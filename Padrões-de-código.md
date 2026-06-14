@@ -1,5 +1,3 @@
-# Padrões de Código
-
 ## Visão Geral
 
 Este documento descreve os padrões técnicos concretos adotados no projeto **api-napi-abelhas** para garantir consistência entre todos os módulos.
