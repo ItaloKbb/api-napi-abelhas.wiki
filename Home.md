@@ -8,12 +8,12 @@ Documentação técnica do projeto **api-napi-abelhas**, uma API REST para geren
 
 | # | Documento | Conteúdo |
 |---|-----------|----------|
-| 1 | [Normas de Desenvolvimento](./01-normas-de-desenvolvimento.md) | Estrutura de módulos, nomenclatura, padrões de commits, testes e linting |
-| 2 | [Padrões de Código](./02-padroes-de-codigo.md) | DTOs com Zod, padrões de controller/service/module, autenticação, cache e formatação |
-| 3 | [Configurações de Ambiente](./03-configuracoes-de-ambiente.md) | Variáveis de ambiente, Docker Compose, Prisma e boas práticas de segurança |
-| 4 | [Produção x Desenvolvimento](./04-producao-x-desenvolvimento.md) | Diferenças entre ambientes, scripts, banco, storage, checklist de deploy |
-| 5 | [Justificativas de Ferramentas](./05-justificativas-de-ferramentas.md) | Por que NestJS, Prisma, Zod, Clerk, PostgreSQL, Redis, MinIO, Jest e mais |
-| 6 | [Arquitetura](./06-arquitetura.md) | Princípios Clean, DRY, SOLID e Modular — definição das camadas Controller, Service, DTO e Repository |
+| 1 | [Normas de Desenvolvimento](Normas de desenvolvimento) | Estrutura de módulos, nomenclatura, padrões de commits, testes e linting |
+| 2 | [Padrões de Código](Padrões de código) | DTOs com Zod, padrões de controller/service/module, autenticação, cache e formatação |
+| 3 | [Configurações de Ambiente](Configurações de Ambiente) | Variáveis de ambiente, Docker Compose, Prisma e boas práticas de segurança |
+| 4 | [Produção x Desenvolvimento](Produção x Desenvolvimento) | Diferenças entre ambientes, scripts, banco, storage, checklist de deploy |
+| 5 | [Justificativas de Ferramentas](Justificativas de Ferramentas) | Por que NestJS, Prisma, Zod, Clerk, PostgreSQL, Redis, MinIO, Jest e mais |
+| 6 | [Arquitetura](Arquitetura) | Princípios Clean, DRY, SOLID e Modular — definição das camadas Controller, Service, DTO e Repository |
 
 ---
 
