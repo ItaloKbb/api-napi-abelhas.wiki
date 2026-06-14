@@ -1,5 +1,3 @@
-# Arquitetura
-
 ## Visão Geral
 
 O projeto **api-napi-abelhas** adota uma arquitetura **Clean**, **DRY**, **SOLID** e **Modular**, implementada sobre o framework NestJS. Cada módulo de domínio é autocontido e segue uma separação clara de responsabilidades em quatro camadas: **Controller**, **Service**, **DTO** e **Repository** (via `PrismaService`).
