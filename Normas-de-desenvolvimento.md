@@ -1,5 +1,3 @@
-# Normas de Desenvolvimento
-
 ## Visão Geral
 
 Este documento estabelece as normas que todos os colaboradores do projeto **api-napi-abelhas** devem seguir para garantir consistência, manutenibilidade e qualidade do código.
